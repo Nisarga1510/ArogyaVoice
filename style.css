@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf4ff;
+    color: #172b4d;
+}
+
+header {
+    background: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px #d5e0ef;
+}
+
+header h1 {
+    color: #087f8c;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #17345e;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 35px;
+    background: linear-gradient(120deg, #e4f6ff, #ffffff);
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #143b70;
+}
+
+.dashboard {
+    padding: 25px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #d9e4f3;
+}
+
+.card h3 {
+    color: #087f8c;
+}
+
+.panel {
+    margin: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #d9e4f3;
+}
+
+input, select, button {
+    padding: 12px;
+    margin: 8px 4px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+button {
+    background: #087f8c;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background: #065e70;
+}
+
+footer {
+    background: #102d56;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media(max-width: 800px) {
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media(max-width: 500px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,234 @@
+v<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArogyaVoice | Hospital Receptionist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <h1>✚ ArogyaVoice</h1>
+        <p>Autonomous Hospital Receptionist</p>
+    </div>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#patients">Patients</a>
+        <a href="#appointments">Appointments</a>
+        <a href="#calls">Live Calls</a>
+    </nav>
+
+    <span class="online">● System Online</span>
+</header>
+
+<section class="hero">
+    <div>
+        <p>SMART HOSPITAL OPERATIONS</p>
+        <h2>Smarter Calls.<br>Better Care.</h2>
+        <h3>AI-powered multilingual hospital receptionist</h3>
+        <p>English • Hindi • Kannada</p>
+    </div>
+    <div class="hero-icon">🩺 💙</div>
+</section>
+
+<main id="dashboard">
+
+    <section class="dashboard">
+
+        <div class="card">
+            <h3>📞 Active Calls</h3>
+            <h2 id="activeCalls">2</h2>
+            <p>Live conversations</p>
+        </div>
+
+        <div class="card">
+            <h3>📅 Appointments Today</h3>
+            <h2 id="appointmentCount">0</h2>
+            <p>Registered appointments</p>
+        </div>
+
+        <div class="card">
+            <h3>🚨 Escalations</h3>
+            <h2 id="escalationCount">0</h2>
+            <p>Cases needing staff</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Response Time</h3>
+            <h2>0.8 sec</h2>
+            <p>Demo metric</p>
+        </div>
+
+    </section>
+
+    <section class="panel" id="patients">
+
+        <h2>🧑 Patient Registration</h2>
+
+        <form id="patientForm">
+
+            <input type="text" id="patientName"
+                   placeholder="Full Name" required>
+
+            <input type="number" id="patientAge"
+                   placeholder="Age" min="1" max="120" required>
+
+            <input type="tel" id="patientPhone"
+                   placeholder="Phone Number"
+                   pattern="[0-9]{10}" required>
+
+            <select id="patientDepartment" required>
+                <option value="">Select Department</option>
+                <option>General Medicine</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+            </select>
+
+            <button type="submit">Register Patient</button>
+
+        </form>
+
+        <h3>Registered Patients</h3>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Phone</th>
+                        <th>Department</th>
+                    </tr>
+                </thead>
+                <tbody id="patientList"></tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <section class="panel" id="appointments">
+
+        <h2>📅 Appointment Booking</h2>
+
+        <form id="appointmentForm">
+
+            <input type="text" id="appointmentName"
+                   placeholder="Patient Name" required>
+
+            <select id="appointmentDepartment" required>
+                <option value="">Choose Department</option>
+                <option>General Medicine</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+            </select>
+
+            <input type="date" id="appointmentDate" required>
+
+            <input type="time" id="appointmentTime" required>
+
+            <button type="submit">Book Appointment</button>
+
+        </form>
+
+        <h3>Appointments</h3>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Patient</th>
+                        <th>Department</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody id="appointmentList"></tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <section class="panel" id="calls">
+
+        <h2>🎙️ Voice Reception Demo</h2>
+
+        <p>
+            Try a browser voice demo. This uses speech recognition
+            when supported by your browser; it is not a real hospital
+            telephone or AI receptionist.
+        </p>
+
+        <select id="voiceLanguage">
+            <option value="en-IN">English</option>
+            <option value="hi-IN">Hindi</option>
+            <option value="kn-IN">Kannada</option>
+        </select>
+
+        <button id="startVoice">🎤 Start Voice Demo</button>
+
+        <p id="voiceStatus">Voice demo is ready.</p>
+
+        <div id="transcript"></div>
+
+    </section>
+
+    <section class="panel">
+
+        <h2>Patient Journey</h2>
+
+        <div class="journey">
+            <div class="journey-card">
+                <h3>1. Registration</h3>
+                <p>Patient details captured</p>
+            </div>
+
+            <div class="journey-card">
+                <h3>2. Voice Conversation</h3>
+                <p>Multilingual interaction</p>
+            </div>
+
+            <div class="journey-card">
+                <h3>3. Appointment</h3>
+                <p>Booking and confirmation</p>
+            </div>
+
+            <div class="journey-card">
+                <h3>4. Patient Support</h3>
+                <p>Pre-visit information</p>
+            </div>
+
+            <div class="journey-card">
+                <h3>5. Escalation</h3>
+                <p>Urgent cases handed to staff</p>
+            </div>
+
+            <div class="journey-card">
+                <h3>6. Monitoring</h3>
+                <p>Reception dashboard</p>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        ArogyaVoice | SOP-Grounded Information |
+        Human Handoff for Urgent Cases
+    </p>
+    <p>Prototype • Demo Data • Not for real clinical decisions</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
